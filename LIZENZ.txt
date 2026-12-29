@@ -1,0 +1,29 @@
+LightSearch – Lizenz
+
+Copyright (c) 2026 dressler-apps. Alle Rechte vorbehalten.
+https://dressler-apps.github.io/LightSearch/
+
+LightSearch wird kostenlos zur Verfügung gestellt.
+
+Erlaubt ist:
+  - die Nutzung, privat wie beruflich, auf beliebig vielen eigenen Rechnern;
+  - die Weitergabe an andere, sofern sie kostenlos und unverändert erfolgt
+    (vollständiges Programmpaket).
+
+Nicht erlaubt ist:
+  - LightSearch zu verkaufen, zu vermieten oder gegen Entgelt weiterzugeben;
+  - das Programm zu verändern, zu dekompilieren oder zurückzuentwickeln, soweit
+    das Gesetz oder die Lizenzen der Fremdbestandteile dies nicht gestatten.
+
+Haftung
+LightSearch wird unentgeltlich überlassen. Gehaftet wird nur für Vorsatz und grobe
+Fahrlässigkeit, nach dem Produkthaftungsgesetz sowie bei Verletzung von Leben,
+Körper oder Gesundheit. Eine darüber hinausgehende Gewährleistung oder Haftung,
+insbesondere für Datenverlust, besteht nicht.
+
+Datenschutz
+LightSearch hat kein Konto und keine Statistik. Fotos und Katalog verlassen den Mac nicht. Nur beim ersten Start wird das Modell von Hugging Face geladen.
+
+Software anderer Hersteller
+Bestandteile anderer Hersteller stehen unter ihren eigenen Lizenzen
+(THIRD-PARTY-LICENSES.txt). Diese gehen den Regelungen oben vor.
